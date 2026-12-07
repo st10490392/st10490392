@@ -18,12 +18,12 @@ I build end-to-end software: Flutter clients, TypeScript APIs, web experiences, 
 
 ### CodePhantom Technologies — multi-platform software ecosystem
 
-I lead development of a connected product ecosystem spanning a Flutter client, a TypeScript backend, and a public company website. The app and backend repositories are private; the public website and engineering portfolio provide a recruiter-safe overview.
+I lead development of a connected product ecosystem spanning a Flutter client, a TypeScript backend, and a public company website. The backend repository is private; the app, public website and engineering portfolio provide a recruiter-safe overview.
 
 | Project | Stack | Engineering work |
 |---|---|---|
 | [CodePhantom Website](https://github.com/st10490392/code-phantom-website) | Next.js, React, TypeScript, Tailwind CSS, Framer Motion | Responsive company website, structured content, reusable components, animated interactions, SEO and a server-side site-assistant route. |
-| CodePhantom App *(private)* | Flutter, Dart, Android, PWA | Authentication and account flows, role/permission-aware navigation, admin dashboard, scanner and signal interfaces, licensing, notifications, and EA-control surfaces. |
+| [CodePhantom App](https://github.com/st10490392/code-phantom-App) | Flutter, Dart, Android, PWA | Authentication and account flows, role/permission-aware navigation, admin dashboard, scanner and signal interfaces, licensing, notifications, and EA-control surfaces. |
 | CodePhantom Backend *(private)* | Node.js, TypeScript, Express, PostgreSQL, Supabase | API services, authentication, permissions/RBAC, licensing and entitlements, device binding, integration keys, audit trails, scanner workflows, and notification infrastructure. |
 
 **Recent app engineering:** implemented and tested permission-gated admin dashboard access, corrected dashboard issues, and verified the admin dashboard and API-admin service test targets. The broader app test run was reported passing on the development branch.
@@ -70,9 +70,9 @@ An academic event-management API for running, walking, and cycling events. Demon
 
 ### Magical Conquest
 
-[Repository](https://github.com/st10490392/magical-conquest-) · **Unreal Engine**
+[Repository](https://github.com/st10490392/magical-conquest-) · **Python · Pygame**
 
-A fantasy game prototype exploring gameplay systems including progression, combat, inventory/equipment, and loot.
+A fantasy RPG systems prototype covering combat, magic, equipment, levelling and save/load, with unit tests. It is built to test the core rules before any move to a 3D engine.
 
 ---
 
@@ -121,9 +121,9 @@ In progress · Expected completion: 2027
 | [Engineering Portfolio](https://github.com/st10490392/code-phantom-website/blob/main/docs/ENGINEERING_PORTFOLIO.md) | Recruiter-safe overview of the wider private CodePhantom systems |
 | [Engineering Milestones](./ENGINEERING_MILESTONES.md) | Detailed record of implementation and research milestones |
 | [RaceDay API / POE](https://github.com/st10490392/PROG6212W_POE) | C#, ASP.NET Core, EF Core, SQL Server, API design and tests |
-| [Magical Conquest](https://github.com/st10490392/magical-conquest-) | Unreal Engine game-development prototype |
+| [Magical Conquest](https://github.com/st10490392/magical-conquest-) | Python/Pygame RPG systems prototype |
 
-The CodePhantom app and backend are private repositories. I can discuss the architecture, engineering decisions, and relevant implementation work during an interview or technical review.
+The CodePhantom backend is a private repository. I can discuss the architecture, engineering decisions, and relevant implementation work during an interview or technical review.
 
 ---
 
